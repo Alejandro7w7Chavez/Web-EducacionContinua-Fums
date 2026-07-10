@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Educación Continua</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/Facultades.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+    <div class="container">
+        <img src="https://sanmartin.edu.co/wp-content/uploads/2024/01/logo-nueva-san-martin-BLANCO-1-1024x315.png" class="logo">
+    </div>
+
+        <button id="abrirModal" class="btn-contacto">
+            Contactarme
+        </button>
+
+</header>
+
+    <!-- ================= HERO ================= -->
+
+    <header class="hero">
+
+        <div class="hero-overlay">
+
+            <div class="hero-contenido">
+
+                <span class="etiqueta">
+                    Facultad de Ciencias de la Salud
+                </span>
+
+                <h1>
+                    Educación Continua
+                </h1>
+
+                <p>
+                    Programas de actualización profesional, diplomados,
+                    cursos y talleres diseñados para fortalecer tus
+                    competencias laborales.
+                </p>
+
+                <div class="estadisticas">
+
+                    <div class="estadistica">
+
+                        <i class="fa-solid fa-book-open"></i>
+
+                        <h2 id="contadorCursos">
+                            0
+                        </h2>
+
+                        <span>Programas</span>
+
+                    </div>
+
+                    <div class="estadistica">
+
+                        <i class="fa-solid fa-laptop"></i>
+
+                        <h2>
+                            3
+                        </h2>
+
+                        <span>Modalidades</span>
+
+                    </div>
+
+                    <div class="estadistica">
+
+                        <i class="fa-solid fa-calendar"></i>
+
+                        <h2>
+                            2026
+                        </h2>
+
+                        <span>Cohorte</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= BUSCADOR ================= -->
+
+    <section class="busqueda">
+
+        <div class="contenedor">
+
+            <div class="buscador">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="buscar"
+                    placeholder="Buscar programas...">
+
+            </div>
+
+            <div class="filtros">
+
+                <button class="filtro activo" data-filtro="Todos">
+                    Todos
+                </button>
+
+                <button class="filtro" data-filtro="Curso">
+                    Cursos
+                </button>
+
+                <button class="filtro" data-filtro="Diplomado">
+                    Diplomados
+                </button>
+
+                <button class="filtro" data-filtro="Taller">
+                    Talleres
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TARJETAS ================= -->
+
+    <main class="contenedor">
+
+        <section
+            class="contenedor-cards"
+            id="contenedorCards">
+
+            <!-- JavaScript genera todas las tarjetas aquí -->
+
+        </section>
+
+    </main>
+
+    <!-- ================= MODAL ================= -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-card">
+
+            <button
+                class="cerrar"
+                id="cerrarModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <div class="modal-icono">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+            </div>
+
+            <h2>
+                Continúa tu inscripción
+            </h2>
+
+            <p class="descripcion">
+
+                Serás redireccionado al sistema académico
+                <strong>SINU</strong>, donde completarás el proceso de inscripción.
+
+            </p>
+
+            <div class="pasos">
+
+                <div class="paso">
+
+                    <div class="numero">
+                        1
+                    </div>
+
+                    <div>
+
+                        <h4>Registro</h4>
+
+                        <p>Crea o inicia sesión en tu cuenta.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="paso">
+
+                    <div class="numero">
+                        2
+                    </div>
+
+                    <div>
+
+                        <h4>Datos personales</h4>
+
+                        <p>Completa la información solicitada.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="paso">
+
+                    <div class="numero">
+                        3
+                    </div>
+
+                    <div>
+
+                        <h4>Pago</h4>
+
+                        <p>Selecciona tu método de pago.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="paso">
+
+                    <div class="numero">
+                        4
+                    </div>
+
+                    <div>
+
+                        <h4>Matrícula</h4>
+
+                        <p>Finaliza tu inscripción.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="modal-botones">
+
+                <button
+                    class="btn cancelar"
+                    id="btnCancelar">
+
+                    Cancelar
+
+                </button>
+
+                <button
+                    class="btn continuar"
+                    id="btnContinuar">
+
+                    Continuar con SINU
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div class="footer-logo">
+            <img src="https://sanmartin.edu.co/wp-content/uploads/2024/01/logo-nueva-san-martin-BLANCO-1-1024x315.png" alt="San Martín">
+        </div>
+
+        <div class="footer-col">
+            <h4>Facultades</h4>
+            <p>Ciencias de la Salud</p>
+            <p>Medicina Veterinaria</p>
+            <p>C. Administrativas</p>
+            <p>CEIN</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Información</h4>
+            <p>Proceso de inscripción</p>
+            <p>Medios de pago</p>
+            <p>Convenios</p>
+            <p>Certificados</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p>Bogotá · Cra 18 #84-54</p>
+            <p>(601) 344 5000</p>
+            <p>educacioncontinua@sanmartin.edu.co</p>
+        </div>
+
+    </div>
+
+    <div class="footer-info">
+        <h4>EDUCACIÓN CONTINUA</h4>
+        <p>
+            Formación continua de calidad para profesionales que
+            buscan actualización y crecimiento en Colombia.
+        </p>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Fundación Universitaria San Martín · Vigilada Mineducación</p>
+        <p>Prototipo de navegación · Educación Continua</p>
+    </div>
+</footer>
+
+    <!-- JavaScript -->
+
+    <script src="../js/FCS.js"></script>
+
+</body>
+
+</html>

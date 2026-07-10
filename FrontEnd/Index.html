@@ -1,24 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Extension e invetigacion</title>
-    <link rel="stylesheet" href="Index.css">
-    <link rel="phytonsheet" href="index.js">
+    <title>Educación Continua</title>
+    <link rel="stylesheet" href="css/Index.css">
 </head>
+
 <body>
+
     <!-- encabezado -->
     <header>
     <div class="container">
-        <img src="https://permanencia.sanmartin.edu.co/images/logo.png" class="logo">
+        <img src="https://sanmartin.edu.co/wp-content/uploads/2024/01/logo-nueva-san-martin-BLANCO-1-1024x315.png" class="logo">
     </div>
 
-    <nav>
-        <button onclick="window.location.href='#'">
-            Contactanos
+        <button id="abrirModal" class="btn-contacto">
+            Contactarme
         </button>
-    </nav>
+
 </header>
 <!-- buscador y titulo -->
 <section id="inicio">
@@ -28,18 +28,6 @@
     <div class="btn-menu-contenido">
         <label for="btn-menu">☰ Menú</label>
     </div>
-
-    <h3 class="etiqueta">PROGRAMAS ACTIVOS 2025 - 2026</h3>
-
-    <h1>
-        Educación <br>
-        <span>Continua</span>
-    </h1>
-
-    <h3 class="descripcion">
-        Programas de actualización, formación y desarrollo profesional de la Fundación Universitaria San Martín.
-    </h3>
-    <h3 class="etiqueta">PROGRAMAS ACTIVOS 2025 - 2026</h3>
 
     <h1>
         Educación <br>
@@ -102,7 +90,7 @@
                 </div>
                     <h3>Facultad de Ciencias de la Salud</h3>
                     <p>Programas de actualización clínica, habilidades asistenciales y formación especializada para profesionales de la salud.</p>
-                    <button>Ver programas</button>
+                    <button id="FCS" onclick="window.location.href='html/FCS.html'"">Ver programas</button>
                 </div>
 
             <div class="card">
@@ -111,15 +99,15 @@
                 </div>
                     <h3>Facultad de Medicina Veterinaria</h3>
                     <p>Formación de alto nivel en clínica veterinaria, diagnóstico y manejo de fauna silvestre para médicos veterinarios.</p>
-                    <button>Ver programas</button>
+                    <button id="FMV" onclick="window.location.href='html/FMV.html'">Ver programas</button>
                 </div>
             <div class="card">
                 <div class="card-top administrativa">
                     <span class="etiqueta_Administrativas">Administrativas</span>
                 </div>
                     <h3>Facultad de Ciencias Administrativas</h3>
-                    <p>Programas de liderazgo, gestión empresarial, derecho laboral y competencias digitales para el mundo profesional actual.</p>
-                    <button>Ver programas</button>
+                    <p>Programas de liderazgo, gestión empresarial, derecho laboral y competencias para el mundo profesional actual.</p>
+                    <button id="FCA" onclick="window.location.href='html/FCA.html'">Ver programas</button>
                 </div>
 
             <div class="card">
@@ -127,8 +115,8 @@
                     <span class="etiqueta_Emprendimiento">Emprendimiento</span>
                 </div>
                     <h3>Centro de Emprendimiento</h3>
-                    <p>Programas para desarrollar mentalidad emprendedora, innovar con metodologías ágiles y potenciar el crecimiento empresarial.</p>
-                    <button>Ver programas</button>
+                    <p>Programas para desarrollar mentalidad emprendedora, innovar con metodologías y potenciar el crecimiento empresarial.</p>
+                    <button id="CEIN" onclick="window.location.href='html/CEIN.html'">Ver programas</button>
                 </div>
     </div>
         </div>
@@ -194,8 +182,6 @@
         <p>© 2026 Fundación Universitaria San Martín · Vigilada Mineducación</p>
         <p>Prototipo de navegación · Educación Continua</p>
     </div>
-
 </footer>
-
 </body>
 </html>
